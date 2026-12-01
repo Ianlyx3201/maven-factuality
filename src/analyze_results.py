@@ -142,7 +142,7 @@ def main():
         "originally_correct_subset": correct,
         "by_label": by_label,
         "limitations": (
-            "Development data and evidence-annotated eligible subset only. "
+            "Evidence-annotated eligible subset only. "
             "Intervals reflect document resampling, not uncertainty from model training or control selection. "
             "Matched controls may contain relevant cues; masking may introduce distribution shift."
         ),
