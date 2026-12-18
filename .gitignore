@@ -223,3 +223,14 @@ __marimo__/
 /data/
 /models/
 /outputs/
+# Private records and local deliveries
+/research/
+AGENTS.md
+*.zip
+*.bundle
+*.safetensors
+*.pt
+*.pth
+/private_checks/
+*.pem
+.env.*

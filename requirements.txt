@@ -1,0 +1,6 @@
+torch==2.11.0+cu128
+transformers==4.57.6
+scikit-learn==1.9.1
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
